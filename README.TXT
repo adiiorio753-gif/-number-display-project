@@ -19,4 +19,7 @@ call the object's methods, such as increment and setValue.
 4. /**
 * A tutor which acts as an instructor of the students
 /**
-5.
+6. see if the value has rolled over seeing if the minutes value is 0 if it is thenadd one increment to the hours objects.
+8.
+10.Error: non-static method getValue() cannot be referenced from a static context
+11.Error: '.class' expected
